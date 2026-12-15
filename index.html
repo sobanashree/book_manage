@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Haven - Online Book Store</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 65px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #FAF7F2;
+            color: #302820;
+        }
+
+        /* Header */
+        header {
+            background-color: #3E3028;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #6B5144;
+            padding: 18px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #E6C9A8;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 50px 20px;
+            text-align: center;
+            scroll-margin-top: 65px;
+        }
+
+        section h2 {
+            color: #604735;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        /* Home */
+        #home {
+            background-color: #EFE5D8;
+            padding: 85px 20px;
+        }
+
+        #home h2 {
+            font-size: 35px;
+        }
+
+        #home p {
+            font-size: 17px;
+            margin: 12px;
+        }
+
+        /* About */
+        #about {
+            background-color: #FAF7F2;
+            line-height: 1.8;
+        }
+
+        /* Books */
+        #books {
+            background-color: #F1E9DF;
+        }
+
+        .books {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .book {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #ddd2c5;
+            transition: 0.3s;
+        }
+
+        .book:hover {
+            transform: translateY(-7px);
+        }
+
+        .book img {
+            width: 150px;
+            height: 180px;
+            border-radius: 5px;
+            object-fit: cover;
+        }
+
+        .book h3 {
+            color: #604735;
+            margin: 15px 0;
+        }
+
+        .book p {
+            margin: 8px;
+        }
+
+        .price {
+            color: #A46E42;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Contact */
+        #contact {
+            background-color: #EFE5D8;
+        }
+
+        .contact-details {
+            background-color: white;
+            max-width: 450px;
+            margin: 25px auto 0;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #ddd2c5;
+            text-align: left;
+            line-height: 2.5;
+        }
+
+        .contact-details b {
+            color: #604735;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #3E3028;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            nav {
+                padding: 15px 5px;
+            }
+
+            nav a {
+                margin: 8px;
+                font-size: 14px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            #home h2 {
+                font-size: 27px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>📚 Book Haven</h1>
+        <p>A World of Stories and Knowledge</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#books">Books</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to Book Haven!</h2>
+
+        <p>Find your next favourite book and explore a world of knowledge.</p>
+
+        <p>Read More, Learn More and Dream More!</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+
+        <p>
+            Book Haven is an online bookstore where book lovers
+            can discover interesting books at affordable prices.
+        </p>
+
+        <p>
+            Our goal is to encourage reading and make books
+            accessible to everyone.
+        </p>
+    </section>
+
+    <!-- Books Section -->
+    <section id="books">
+        <h2>Our Book Collection</h2>
+
+        <div class="books">
+
+            <div class="book">
+
+                <img src="https://placehold.co/150x180/80634D/FFFFFF?text=Novel"
+                alt="Fiction Book">
+
+                <h3>Fiction Book</h3>
+
+                <p>Enjoy beautiful stories.</p>
+
+                <p class="price">₹250</p>
+
+            </div>
+
+            <div class="book">
+
+                <img src="https://placehold.co/150x180/9B795D/FFFFFF?text=Science"
+                alt="Science Book">
+
+                <h3>Science Book</h3>
+
+                <p>Discover new ideas.</p>
+
+                <p class="price">₹300</p>
+
+            </div>
+
+            <div class="book">
+
+                <img src="https://placehold.co/150x180/B58B65/FFFFFF?text=History"
+                alt="History Book">
+
+                <h3>History Book</h3>
+
+                <p>Explore the past.</p>
+
+                <p class="price">₹200</p>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-details">
+
+            <p><b>Username:</b> Book Haven</p>
+
+            <p><b>Email:</b> bookhaven@gmail.com</p>
+
+            <p><b>Phone:</b> +91 98765 43210</p>
+
+            <p><b>Instagram:</b> @bookhaven</p>
+
+            <p><b>Address:</b> Coimbatore, Tamil Nadu</p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Book Haven | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
